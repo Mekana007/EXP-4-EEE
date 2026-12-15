@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Mekana A | **Reg. No.:** | 26019644 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 12/12/2026 | **Batch / Section:** | ODD JR 26-27 |
 
 ---
 
@@ -51,57 +51,64 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ## CIRCUIT DIAGRAMS
 
-### Half wave rectifier without filter
+### Half Wave Rectifier Without Filter
 
-*[ Insert the half wave rectifier without filter circuit diagram here ]*
+![Half Wave Rectifier Without Filter](hw_without_filter.png)
 
-**Figure 1:** Half wave rectifier without filter
+**Figure 1:** Half wave rectifier without filter.
 
-### Half wave rectifier with filter
+### Half Wave Rectifier With Filter
 
-*[ Insert the half wave rectifier with filter circuit diagram here ]*
+![Half Wave Rectifier With Filter](hw_with_filter.png)
 
-**Figure 2:** Half wave rectifier with filter
+**Figure 2:** Half wave rectifier with capacitor filter.
 
-### Full wave bridge rectifier without filter
+### Full Wave Bridge Rectifier Without Filter
 
-*[ Insert the full wave bridge rectifier without filter circuit diagram here ]*
+![Full Wave Bridge Rectifier Without Filter](fw_without%20fliter.png)
 
-**Figure 3:** Full wave bridge rectifier without filter
+**Figure 3:** Full wave bridge rectifier without filter.
 
-### Full wave bridge rectifier with filter
+### Full Wave Bridge Rectifier With Filter
 
-*[ Insert the full wave bridge rectifier with filter circuit diagram here ]*
+![Full Wave Bridge Rectifier With Filter](fw_with_filter.png)
 
-**Figure 4:** Full wave bridge rectifier with filter
+**Figure 4:** Full wave bridge rectifier with capacitor filter.
 
 ## SIMULATION AND WAVEFORMS USING PROTEUS
 
-Build each rectifier in Proteus, with and without the capacitor filter. Use the virtual oscilloscope to display the input (secondary) and output waveforms together, and paste the screenshots below.
+### Half Wave Rectifier Without Filter
 
-### Half wave rectifier without filter – waveform
+![Half Wave Rectifier Without Filter Waveform](hw_without_filter_waveform.webp)
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
+**Figure 5:** Input and output waveforms of the half wave rectifier without filter.
 
-**Figure 5:** Proteus waveform – half wave rectifier without filter
+The yellow waveform represents the AC input and the blue waveform represents the half wave rectified output. Only the positive half cycles appear at the output.
 
-### Half wave rectifier with filter – waveform
+### Half Wave Rectifier With Filter
 
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
+![Half Wave Rectifier With Filter Waveform](hw_with_filter_Waveform.webp)
 
-**Figure 6:** Proteus waveform – half wave rectifier with filter
+**Figure 6:** Input and output waveforms of the half wave rectifier with filter.
 
-### Full wave bridge rectifier without filter – waveform
+The capacitor reduces the ripples in the output and produces a smoother DC voltage.
 
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
+### Full Wave Bridge Rectifier Without Filter
 
-**Figure 7:** Proteus waveform – full wave bridge rectifier without filter
+![Full Wave Bridge Rectifier Without Filter Waveform](fw_without_filter_waveform.png)
 
-### Full wave bridge rectifier with filter – waveform
+**Figure 7:** Input and output waveforms of the full wave bridge rectifier without filter.
 
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
+The yellow waveform represents the AC input and the pink waveform represents the rectified output. Both half cycles of the input are converted into positive output pulses.
 
-**Figure 8:** Proteus waveform – full wave bridge rectifier with filter
+### Full Wave Bridge Rectifier With Filter
+
+![Full Wave Bridge Rectifier With Filter Waveform](fw_with_filter_waveform.png)
+
+**Figure 8:** Input and output waveforms of the full wave bridge rectifier with filter.
+
+The capacitor reduces the ripples and produces a nearly constant DC output.
+
 
 ## FORMULAE
 
